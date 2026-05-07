@@ -1,0 +1,16 @@
+RESPUESTA:
+
+1. Repositorio:
+Es la carpeta principal de un proyecto donde Git guarda todos los archivos y el historial 
+completo de cambios. Puede estar guardado en tu computador o en una plataforma como GitHub
+ para trabajar en equipo.
+
+2. Commit:
+Es guardar una versión de tu proyecto en un momento específico, como tomarle una foto. 
+Cada commit lleva un mensaje que explica qué cambios hiciste, por ejemplo "Agregué 
+los archivos de la tarea".
+
+3. Push:
+Es el comando que usas para subir los commits que hiciste en tu computador hacia el 
+repositorio remoto en GitHub. 
+Así tus cambios quedan guardados en la nube y otras personas del equipo pueden verlos.
